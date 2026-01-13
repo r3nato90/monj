@@ -1,0 +1,12 @@
+body{margin:0;font-family:Inter,Arial;background:#0b1220;color:#e5e7eb}
+.page-title{font-size:26px;margin-bottom:20px}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{padding:14px;border-bottom:1px solid #1e293b}
+.badge{padding:6px 12px;border-radius:999px;font-size:12px}
+.badge.ok{background:#16a34a;color:#020617}
+.badge.fail{background:#dc2626}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card.health{border-radius:18px;padding:24px;text-align:center}
+.card.health.green{background:#16a34a}
+.card.health.yellow{background:#ca8a04}
+.card.health.red{background:#dc2626}

@@ -1,0 +1,8 @@
+
+CREATE TABLE IF NOT EXISTS gateway_sla (
+ id BIGINT AUTO_INCREMENT PRIMARY KEY,
+ gateway VARCHAR(30),
+ success TINYINT(1),
+ latency_ms INT,
+ created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);

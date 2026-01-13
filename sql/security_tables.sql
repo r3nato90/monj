@@ -1,0 +1,21 @@
+CREATE TABLE IF NOT EXISTS proxy_cache (
+ id INT AUTO_INCREMENT PRIMARY KEY,
+ proxy VARCHAR(100),
+ latency_ms INT,
+ failures INT DEFAULT 0,
+ last_check DATETIME
+);
+
+CREATE TABLE IF NOT EXISTS ip_blocks (
+ id INT AUTO_INCREMENT PRIMARY KEY,
+ ip VARCHAR(45),
+ attempts INT DEFAULT 0,
+ blocked_until DATETIME
+);
+
+CREATE TABLE IF NOT EXISTS rate_limits (
+ id INT AUTO_INCREMENT PRIMARY KEY,
+ ip VARCHAR(45),
+ hits INT DEFAULT 0,
+ last_hit DATETIME
+);
